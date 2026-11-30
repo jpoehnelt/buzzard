@@ -38,7 +38,7 @@ clap = { version = "4", features = ["derive"] }
 
 # Concurrency and file watching
 rayon = "1"
-notify = "8"
+notify = "9"
 notify-debouncer-mini = "0.7"
 walkdir = "2"
 
